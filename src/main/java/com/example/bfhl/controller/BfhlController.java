@@ -16,6 +16,11 @@ public class BfhlController {
         this.bfhlService = bfhlService;
     }
 
+    @GetMapping("/health")
+    public ResponseEntity<String> health() {
+        return ResponseEntity.ok("OK");
+    }
+
     @PostMapping
     public ResponseEntity<BfhlResponse> processData(@RequestBody BfhlRequest request) {
         try {
